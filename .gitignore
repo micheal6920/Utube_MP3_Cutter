@@ -1,0 +1,10 @@
+# Rust build output
+/target
+Cargo.lock
+
+# Binary tools - recruiters don't need these
+/bin/ffmpeg.exe
+/bin/yt-dlp.exe
+
+# Config with your local paths
+config.json
